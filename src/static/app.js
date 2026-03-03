@@ -27,6 +27,22 @@ document.addEventListener("DOMContentLoaded", () => {
           <p><strong>Availability:</strong> ${spotsLeft} spots left</p>
         `;
 
+        // participants section
+        if (details.participants && details.participants.length > 0) {
+          const header = document.createElement("p");
+          header.innerHTML = "<strong>Participants:</strong>";
+          activityCard.appendChild(header);
+
+          const list = document.createElement("ul");
+          list.className = "participants-list";
+          details.participants.forEach((email) => {
+            const li = document.createElement("li");
+            li.textContent = email;
+            list.appendChild(li);
+          });
+          activityCard.appendChild(list);
+        }
+
         activitiesList.appendChild(activityCard);
 
         // Add option to select dropdown
