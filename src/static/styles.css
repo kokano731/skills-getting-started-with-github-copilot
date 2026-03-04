@@ -142,3 +142,27 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+/* participants list formatting */
+.participants-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.participant-item .remove-btn {
+  cursor: pointer;
+  color: #c62828;
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+.participant-item .remove-btn:hover {
+  color: #a31515;
+}
